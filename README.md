@@ -36,12 +36,6 @@ Navigate to the project folder:
 cd set1/n1-setup
 ```
 
-Install the dependencies:
-
-```bash
-npm install
-```
-
 Run the project:
 
 ```bash
@@ -122,15 +116,15 @@ node index.js list
 
 ### N1 - Project Setup and Package Management
 
-![N1 Screenshot](screenshots/n1.png)
+https://github.com/aquinoJhasmine07/ELEC3-Nodejs-Aquino/tree/set1/set1/n1-setup/Screenshots
 
 ### N2 - Modular Calculator
 
-![N2 Screenshot](screenshots/n2.png)
+https://github.com/aquinoJhasmine07/ELEC3-Nodejs-Aquino/tree/set1/set1/n2-calculator/Screenshots
 
 ### N3 - File Manager with fs and path
 
-![N3 Screenshot](screenshots/n3.png)
+https://github.com/aquinoJhasmine07/ELEC3-Nodejs-Aquino/tree/set1/set1/n3-file-manager/Screenshots
 
 ---
 
